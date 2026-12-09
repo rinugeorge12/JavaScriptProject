@@ -1,7 +1,5 @@
 // Demonstration of break and continue
-
 console.log("Demonstrating continue:");
-
 for (let i = 1; i <= 5; i++) {
 
     if (i === 3) {
@@ -12,7 +10,6 @@ for (let i = 1; i <= 5; i++) {
 }
 
 console.log("Demonstrating break:");
-
 for (let i = 1; i <= 5; i++) {
 
     if (i === 5) {

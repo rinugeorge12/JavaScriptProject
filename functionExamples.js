@@ -8,3 +8,4 @@ const greet1 = function(){
     console.log("Hello JavaScript");
 }
 greet1();
+
